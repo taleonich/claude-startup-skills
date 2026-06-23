@@ -1,0 +1,10 @@
+{
+  "name": "startup-toolkit",
+  "version": "1.0.0",
+  "description": "Two skills for founders: `ideation` (generate & evaluate startup ideas with Y Combinator frameworks) and `founders-playbook` (stage-by-stage operating guide for building an AI-native startup, with wrong-way detection).",
+  "author": {
+    "name": "taleonich"
+  },
+  "homepage": "https://github.com/taleonich/claude-startup-skills",
+  "keywords": ["startup", "founder", "ideation", "product", "y-combinator", "playbook"]
+}
